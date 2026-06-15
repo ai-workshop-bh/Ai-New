@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أهم التقنيات الحديثة المعتمدة على الذكاء الاصطناعي</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 25px;
+            border-bottom: 5px solid #667eea;
+        }
+
+        .main-title {
+            font-size: 44px;
+            font-weight: 900;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #7f8c8d;
+            font-weight: 500;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .category-card {
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 25px 22px 28px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 8px solid;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        /* ألوان للفئات */
+        .cat-secure { border-top-color: #3498db; }
+        .cat-service { border-top-color: #2ecc71; }
+        .cat-daily  { border-top-color: #f39c12; }
+
+        .cat-secure .category-title {
+            color: #3498db;
+            border-bottom-color: #3498db;
+        }
+        .cat-service .category-title {
+            color: #2ecc71;
+            border-bottom-color: #2ecc71;
+        }
+        .cat-daily .category-title {
+            color: #f39c12;
+            border-bottom-color: #f39c12;
+        }
+
+        .category-title {
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon {
+            font-size: 26px;
+        }
+
+        /* فئات الذكاء الاصطناعي الجديدة */
+        .ai-category {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .ai-category.cv { background: linear-gradient(90deg, #3498db, #2980b9); }
+        .ai-category.nlp { background: linear-gradient(90deg, #2ecc71, #27ae60); }
+        .ai-category.gen { background: linear-gradient(90deg, #f39c12, #e67e22); }
+        .ai-category.ml { background: linear-gradient(90deg, #9b59b6, #8e44ad); }
+        .ai-category.rl { background: linear-gradient(90deg, #e74c3c, #c0392b); }
+
+        .tech-image {
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .tech-image img {
+            max-width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .tech-desc {
+            font-size: 15px;
+            color: #546e7a;
+            line-height: 1.7;
+            margin-bottom: 8px;
+        }
+
+        .use-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #34495e;
+            margin: 12px 0 6px;
+        }
+
+        .use-list {
+            list-style: none;
+            padding-right: 18px;
+            font-size: 14px;
+            color: #34495e;
+            line-height: 1.6;
+        }
+
+        .use-list li {
+            position: relative;
+            margin-bottom: 4px;
+        }
+
+        .use-list li::before {
+            content: "•";
+            position: absolute;
+            right: -12px;
+            color: #667eea;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 45px;
+            padding-top: 25px;
+            border-top: 3px solid #ecf0f1;
+            color: #7f8c8d;
+            font-size: 15px;
+        }
+
+        @media (max-width: 1400px) {
+            .grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 900px) {
+            .container { padding: 30px 18px; }
+            .main-title { font-size: 32px; }
+            .grid { grid-template-columns: 1fr; }
+            .tech-image img { height: 160px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <h1 class="main-title">أهم التقنيات الحديثة المعتمدة على الذكاء الاصطناعي</h1>
+
+    </header>
+
+    <div class="grid">
+
+        <!-- 1) التعرف على الوجوه -->
+        <div class="category-card cat-secure">
+            <h2 class="category-title">
+                <span class="icon">👤📷</span>
+                التعرف على الوجوه (Face Recognition)
+            </h2>
+            <div class="ai-category cv">Computer Vision</div>
+            <div class="tech-image">
+                <img src="face-recognition.jpg" alt="رجل يتم التعرف على وجهه">
+            </div>
+            <p class="tech-desc">
+                كاميرات ذكية تميز الأشخاص تلقائيًا من خلال بصمة الوجه باستخدام خوارزميات بيومترية متقدمة.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>المطارات والمنافذ الحدودية</li>
+                <li>أنظمة الحضور والانصراف</li>
+                <li>المباني الذكية والأمن</li>
+            </ul>
+        </div>
+
+        <!-- 2) عدّ الأشخاص وتتبع الحركة -->
+        <div class="category-card cat-secure">
+            <h2 class="category-title">
+                <span class="icon">👥📊</span>
+                عدّ الأشخاص وتتبع الحركة
+            </h2>
+            <div class="ai-category cv">Computer Vision</div>
+            <div class="tech-image">
+                <img src="people-counting.jpg" alt="رجال في مكان عام">
+            </div>
+            <p class="tech-desc">
+                كاميرات تعرف عدد الموجودين وتتبع مسارات الحركة لحظياً باستخدام Pose Estimation.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>المساجد والفعاليات</li>
+                <li>المحلات وإدارة الطوابير</li>
+                <li>تحليل تدفق الزبائن</li>
+            </ul>
+        </div>
+
+        <!-- 3) التعرف على لوحات السيارات -->
+        <div class="category-card cat-secure">
+            <h2 class="category-title">
+                <span class="icon">🚗🔍</span>
+                التعرف على لوحات السيارات (ANPR)
+            </h2>
+            <div class="ai-category cv">Computer Vision + OCR</div>
+            <div class="tech-image">
+                <img src="anpr-car-plate.png" alt="قراءة لوحة سيارة">
+            </div>
+            <p class="tech-desc">
+                قراءة آلية للوحات المركبات باستخدام OCR (التعرف الضوئي على الحروف).
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>مواقف السيارات الذكية</li>
+                <li>أنظمة المخالفات</li>
+                <li>البوابات والمجمعات</li>
+            </ul>
+        </div>
+
+        <!-- 4) التعرف على الأشياء -->
+        <div class="category-card cat-secure">
+            <h2 class="category-title">
+                <span class="icon">🎯🧠</span>
+                التعرف على الأشياء (Object Detection)
+            </h2>
+            <div class="ai-category cv">Computer Vision (YOLO, Faster R-CNN)</div>
+            <div class="tech-image">
+                <img src="object-detection.jpg" alt="كشف الأشياء">
+            </div>
+            <p class="tech-desc">
+                تحديد وتصنيف الأجسام في الصورة (حقيبة، سيارة، شخص) بدقة عالية.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>الأمن والمراقبة</li>
+                <li>المخازن والمستودعات</li>
+                <li>الروبوتات والمتاحف</li>
+            </ul>
+        </div>
+
+        <!-- 5) المساعدات الصوتية -->
+        <div class="category-card cat-daily">
+            <h2 class="category-title">
+                <span class="icon">🎙🤖</span>
+                المساعدات الصوتية الذكية
+            </h2>
+            <div class="ai-category nlp">NLP + Speech Recognition</div>
+            <div class="tech-image">
+                <img src="voice-assistant.jpg" alt="مساعد صوتي">
+            </div>
+            <p class="tech-desc">
+                تحويل الصوت إلى نص (ASR) ثم فهم الأوامر (NLP) وتنفيذها.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>Siri, Google Assistant, Alexa</li>
+                <li>التحكم في المنزل الذكي</li>
+                <li>البحث الصوتي والتذكيرات</li>
+            </ul>
+        </div>
+
+        <!-- 6) ترجمة الصوت الفورية -->
+        <div class="category-card cat-service">
+            <h2 class="category-title">
+                <span class="icon">🌐🎧</span>
+                ترجمة الصوت الفورية
+            </h2>
+            <div class="ai-category nlp">Speech-to-Text + Machine Translation + TTS</div>
+            <div class="tech-image">
+                <img src="speech-translation.png" alt="ترجمة فورية">
+            </div>
+            <p class="tech-desc">
+                صوت → نص → ترجمة → نص → صوت في ثوانٍ باستخدام نماذج مترابطة.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>السفر واللقاءات الدولية</li>
+                <li>المؤتمرات والترجمة الحية</li>
+                <li>خدمة العملاء متعددة اللغات</li>
+            </ul>
+        </div>
+
+        <!-- 7) الروبوتات الذكية -->
+        <div class="category-card cat-service">
+            <h2 class="category-title">
+                <span class="icon">🤖🏨</span>
+                الروبوتات الذكية
+            </h2>
+            <div class="ai-category ml">Computer Vision + NLP + Reinforcement Learning</div>
+            <div class="tech-image">
+                <img src="smart-robot.jpg" alt="روبوت ذكي">
+            </div>
+            <p class="tech-desc">
+                رؤية + فهم لغة + اتخاذ قرارات في بيئة ديناميكية.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>الفنادق والمطاعم</li>
+                <li>المطارات والإرشاد</li>
+                <li>التنظيف المنزلي</li>
+            </ul>
+        </div>
+
+        <!-- 8) التشخيص الطبي -->
+        <div class="category-card cat-service">
+            <h2 class="category-title">
+                <span class="icon">🏥🧠</span>
+                التشخيص الطبي بالذكاء الاصطناعي
+            </h2>
+            <div class="ai-category cv">Computer Vision + Deep Learning</div>
+            <div class="tech-image">
+                <img src="medical-ai.jpg" alt="تشخيص طبي">
+            </div>
+            <p class="tech-desc">
+                CNNs لتحليل الأشعة والصور الطبية بدقة تفوق البشر أحياناً.
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>الأشعة (X-Ray, CT, MRI)</li>
+                <li>تحليل الدم والسونار</li>
+                <li>دعم قرار الطبيب</li>
+            </ul>
+        </div>
+
+        <!-- 9) كشف السلوك غير الطبيعي -->
+        <div class="category-card cat-secure">
+            <h2 class="category-title">
+                <span class="icon">🚨🎥</span>
+                كشف السلوك غير الطبيعي
+            </h2>
+            <div class="ai-category ml">Anomaly Detection + Time Series</div>
+            <div class="tech-image">
+                <img src="anomaly-detection.jpg" alt="كشف شذوذ">
+            </div>
+            <p class="tech-desc">
+                Autoencoders + LSTM للكشف عن السلوكيات غير الطبيعية في الفيديو.
+            </p>
+            <p class="use-title">أمثلة:</p>
+            <ul class="use-list">
+                <li>شخص عند باب حساس طويلاً</li>
+                <li>حقيبة متروكة</li>
+                <li>حركة ليلية غير متوقعة</li>
+            </ul>
+        </div>
+
+        <!-- 10) التوصيات الذكية -->
+        <div class="category-card cat-daily">
+            <h2 class="category-title">
+                <span class="icon">🎯📺</span>
+                التوصيات الذكية
+            </h2>
+            <div class="ai-category ml">Recommendation Systems (Collaborative Filtering)</div>
+            <div class="tech-image">
+                <img src="recommendations.jpg" alt="توصيات">
+            </div>
+            <p class="tech-desc">
+                Matrix Factorization + Deep Learning لاقتراح المحتوى المناسب.
+            </p>
+            <p class="use-title">أين نراها؟</p>
+            <ul class="use-list">
+                <li>YouTube وNetflix</li>
+                <li>Amazon وTikTok</li>
+                <li>Spotify والتسوق</li>
+            </ul>
+        </div>
+
+        <!-- 11) السيارات الذاتية القيادة -->
+        <div class="category-card cat-daily">
+            <h2 class="category-title">
+                <span class="icon">🚗🤖</span>
+                السيارات الذاتية القيادة
+            </h2>
+            <div class="ai-category rl">Computer Vision + Reinforcement Learning</div>
+            <div class="tech-image">
+                <img src="self-driving-car.jpg" alt="سيارة ذاتية">
+            </div>
+            <p class="tech-desc">
+                LiDAR + Radar + Cameras + Path Planning للقيادة التلقائية.
+            </p>
+            <p class="use-title">أمثلة:</p>
+            <ul class="use-list">
+                <li>Tesla Autopilot</li>
+                <li>Waymo وCruise</li>
+                <li>BYD وNIO</li>
+            </ul>
+        </div>
+
+        <!-- 12) تحليل المشاعر -->
+        <div class="category-card cat-service">
+            <h2 class="category-title">
+                <span class="icon">😊📊</span>
+                تحليل المشاعر
+            </h2>
+            <div class="ai-category nlp">NLP (BERT, RoBERTa)</div>
+            <div class="tech-image">
+                <img src="sentiment-analysis.jpg" alt="تحليل مشاعر">
+            </div>
+            <p class="tech-desc">
+                Transformers لفهم نبرة النص (إيجابي/سلبي/غاضب).
+            </p>
+            <p class="use-title">أين تُستخدم؟</p>
+            <ul class="use-list">
+                <li>خدمة العملاء</li>
+                <li>مراقبة الرأي العام</li>
+                <li>تحليل التعليقات</li>
+            </ul>
+        </div>
+
+        <!-- 13) الأمن الذكي في المنزل -->
+        <div class="category-card cat-secure">
+            <h2 class="category-title">
+                <span class="icon">🏠🔐</span>
+                الأمن الذكي في المنزل
+            </h2>
+            <div class="ai-category cv">Computer Vision + Edge AI</div>
+            <div class="tech-image">
+                <img src="smart-home-security.jpg" alt="أمن منزلي">
+            </div>
+            <p class="tech-desc">
+                كاميرات محلية (Edge Computing) تتعرف على العائلة والحيوانات.
+            </p>
+            <p class="use-title">المكونات:</p>
+            <ul class="use-list">
+                <li>كاميرات ذكية</li>
+                <li>أقفال رقمية</li>
+                <li>إنذارات وأتمتة</li>
+            </ul>
+        </div>
+
+        <!-- 14) الذكاء الاصطناعي التوليدي -->
+        <div class="category-card cat-daily">
+            <h2 class="category-title">
+                <span class="icon">🎨🤖</span>
+                الذكاء الاصطناعي التوليدي
+            </h2>
+            <div class="ai-category gen">Generative AI (Diffusion Models, Transformers)</div>
+            <div class="tech-image">
+                <img src="generative-ai.jpg" alt="ذكاء توليدي">
+            </div>
+            <p class="tech-desc">
+                GANs + Stable Diffusion + GPT لإنشاء محتوى جديد من الصفر.
+            </p>
+            <p class="use-title">المنصات:</p>
+            <ul class="use-list">
+                <li>ChatGPT, Claude (نصوص)</li>
+                <li>Midjourney, DALL-E (صور)</li>
+                <li>Runway, Pika (فيديو)</li>
+            </ul>
+        </div>
+        
+<!-- 15) AI Agents - التقنية الجديدة -->
+<div class="category-card cat-service">
+    <h2 class="category-title">
+        <span class="icon">🤖🔧</span>
+        وكلاء الذكاء الاصطناعي (AI Agents)
+    </h2>
+    <div class="ai-category gen">Autonomous AI + Multi-Agent Systems</div>
+    <div class="tech-image">
+        <img src="ai-agents.jpg" alt="وكيل ذكاء اصطناعي ينفذ مهام متعددة">
+    </div>
+    <p class="tech-desc">
+        برامج ذكية تعمل بشكل مستقل، تخطط للمهام، تتخذ قرارات، وتنفذ سلسلة من الإجراءات دون تدخل بشري مستمر.
+    </p>
+    <p class="use-title">كيف تعمل؟</p>
+    <ul class="use-list">
+        <li>تخطيط المهام (Task Planning) + تنفيذ آلي</li>
+        <li>وكلاء متعددون يتعاونون (Multi-Agent Collaboration)</li>
+        <li>تعلم من الأخطاء وتحسين الأداء (Self-Improvement)</li>
+    </ul>
+    <p class="use-title">أمثلة:</p>
+    <ul class="use-list">
+        <li>Auto-GPT, BabyAGI (وكلاء مستقلون)</li>
+        <li>Devon, Devin (برمجة آلية كاملة)</li>
+        <li>وكلاء خدمة عملاء 24/7</li>
+    </ul>
+</div>
+
+    </div>
+
+    <footer class="footer">
+        <p><strong>✅للاستخدام:</strong> ورشة الاستخدام المتقدم للذكاء الاصطناعي في العمل الخيري والإداري</p>
+        <p>كل تقنية مع فئتها العلمية الدقيقة لتسهيل الشرح العلمي في الدورة</p>
+    </footer>
+</div>
+</body>
+</html>
